@@ -1,0 +1,10 @@
+a2a-sdk[http-server]==0.2.16
+protobuf<5
+httpx
+pydantic
+uvicorn
+langchain
+langchain-groq
+langchain-community
+langchain-mcp-adapters
+python-dotenv

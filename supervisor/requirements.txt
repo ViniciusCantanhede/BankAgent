@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+a2a-sdk==0.2.16
+ag-ui-protocol
+langgraph
+langchain
+langchain-groq
+langchain-community
+httpx
+python-dotenv
+protobuf<5

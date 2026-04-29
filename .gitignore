@@ -1,0 +1,7 @@
+# Secrets
+**/.env
+**/.env.*
+
+# Local data and artifacts
+recursos/db.json
+supervisor_response.json
